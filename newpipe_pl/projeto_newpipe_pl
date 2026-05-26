@@ -1,0 +1,29 @@
+	Ele vai entrar no DB, pegar as tabela, fazer um innerjoin ou select e mostra no VIEW. 
+	La vai ter cada video de cada playlist, com uma caixa de seleção em cada um
+	embaixo terá as operações de: 
+		mover video para outra playlist;
+		excluir videos;
+		
+View:
+Tela 1 mostra as playlist
+Tela 2 mostra os videos
+
+Controller
+Operação de mover video
+Operação de remover video
+
+Model
+Integração com nosql
+
+
+Extras:
+Incluir opção de importa playlist. por planilha 
+
+Criar aba de inscrição, onde ela podem ser subdividida em até 2 dimensões(exemplo: 
+1 dimensão= programação, politica, catolicismo; 
+2 dimensão(mundo TI geral)= dentro de programação há canais de tutorial, analise mercadologica...)
+
+Com video:
+Criar aba de inscrição, onde ela podem ser subdividida em até 2 dimensões(exemplo: 
+1 dimensão= video de programação, politica, catolicismo; 
+2 dimensão(mundo TI geral)= dentro de programação há video de tutorial, analise mercadologica...)
